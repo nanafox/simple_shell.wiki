@@ -23,18 +23,28 @@ Before using MSH, ensure you have the following prerequisites installed on your 
 
 ### 2. Download and Installation
 
+You have two options, either install it globally or use it from the projects folder
+
 1. **Clone the Repository:**
    ```bash
    git clone https://github.com/nanafox/simple_shell.git
    cd simple_shell
    ```
 
-2. **Build MSH:**
+2. **Build MSH (Limited to the folder):**
    ```bash
    make
    ```
-
    This command will compile the source code and generate the `msh` executable.
+
+OR
+
+2. **Install MSH(Globally):**
+   ```bash
+   sudo bash install.sh
+   ```
+   This script will install `msh` on the system at `/usr/bin/msh` so you can access it from anywhere. <br />
+   If you used this method, you'll execute with `msh`, you don't need the full path.
 
 ### 3. Basic Usage
 
